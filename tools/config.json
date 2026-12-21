@@ -1,0 +1,33 @@
+{
+ "n": 3326,
+ "name": "Geometry Shapes Pattern Finder",
+ "function": "spots the pattern in polygons from three values and predicts a later term",
+ "palette": "#60a5fa",
+ "layout": "bench",
+ "port": 33260,
+ "defaults": [
+  5.0,
+  8.14159,
+  14.424769999999999,
+  12.0
+ ],
+ "result": [
+  212.34,
+  3.14,
+  3.14,
+  4.71
+ ],
+ "inputs": [
+  "First value",
+  "Second value",
+  "Third value",
+  "Predict term number"
+ ],
+ "outputs": [
+  "Predicted term",
+  "First jump",
+  "Jump growth",
+  "Average jump"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 12 L104 44 L88 98 H32 L16 44Z\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"8\"/></svg>"
+}
