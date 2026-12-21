@@ -1,0 +1,10 @@
+name: ara3326
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Geometry Shapes Pattern Finder — spots the pattern in polygons from three values and predicts a later term (ARA 3326, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3326:
+    main: src/main.cr
